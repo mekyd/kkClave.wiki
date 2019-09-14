@@ -25,6 +25,6 @@
 * 2.1mm barrel Jack/Plug
 * [Perf boards](https://www.radioshack.com/products/general-purpose-ic-pc-board)
 * i2c Grove breakout
-### Loads
+### AC Loads
 * 120V~ .5A Fan
 * 600W Heater
