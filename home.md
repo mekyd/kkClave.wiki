@@ -10,7 +10,7 @@ This is a simple yogurt incubator that uses an arduino mega, a relay shield, and
 ## Wiki Contents
 1. [**fabrication**](https://github.com/cdyn/kkClave/wiki/fabrication) Build notes
 2. [**manpage**](https://github.com/cdyn/kkClave/wiki/manpage) System User Manual
-3. [**partslist**](https://github.com/cdyn/kkClave/wiki/partslist)
+3. [**partslist**](https://github.com/cdyn/kkClave/wiki/partslist) List of parts used
 
 ## TODO:
 *  implement Ethernet
