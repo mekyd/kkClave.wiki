@@ -31,7 +31,7 @@
 |Blue AMP Male Disconnects | 2 | 14 AWG |
 |[2.1mm DC barrel jack](https://www.adafruit.com/product/373) | 4 | 18 AWG 12v 3A Load |
 |[2.1mm Barrel Connector - DC Power Plug](https://www.adafruit.com/product/3310) | 4 | 18 AWG 12v 3A Load |
-| Dupont Terminal Connector Kit | 1 | 24 AWG |
+|[Dupont Terminal Connector Kit](https://www.microcenter.com/product/485527/inland-dupont-connector-kit---635-piece) | 1 | 24 AWG |
 |[Perf boards](https://www.radioshack.com/products/general-purpose-ic-pc-board) | 1 | 12V supply and sensor breakout |
 |i2c Grove breakout | 1 | i2c bus |
 |i2c Grove cable | 2 | i2c cables |
