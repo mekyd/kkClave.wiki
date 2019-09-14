@@ -33,8 +33,8 @@
 |[2.1mm Barrel Connector - DC Power Plug](https://www.adafruit.com/product/3310) | 4 | 18 AWG 12v 3A Load |
 |[Dupont Terminal Connector Kit](https://www.microcenter.com/product/485527/inland-dupont-connector-kit---635-piece) | 1 | 24 AWG |
 |[Perf boards](https://www.radioshack.com/products/general-purpose-ic-pc-board) | 1 | 12V supply and sensor breakout |
-|i2c Grove breakout | 1 | i2c bus |
-|i2c Grove cable | 2 | i2c cables |
+|[i2c Grove Hub](https://www.seeedstudio.com/Grove-I2C-Hub-p-851.html) | 1 | i2c bus |
+|[Grove Cable](https://www.seeedstudio.com/Grove-Universal-4-Pin-Buckled-20cm-Cable-5-PCs-pack.html) | 2 | i2c cables |
 ### AC Loads
 |Part|Count|Note|
 |---|:---:|---:|
