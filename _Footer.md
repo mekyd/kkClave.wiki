@@ -1,1 +1,1 @@
-[*GNU General Public License v3.0*](https://github.com/cdyn/kkClave/blob/master/LICENSE)
+[**Custom Dynamics**](https://www.customdyn.com) © [*GNU General Public License v3.0*](https://github.com/cdyn/kkClave/blob/master/LICENSE)
