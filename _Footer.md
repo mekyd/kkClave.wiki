@@ -1,0 +1,1 @@
+[*GNU General Public License v3.0*](https://github.com/cdyn/kkClave/blob/master/LICENSE)
