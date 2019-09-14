@@ -1,7 +1,7 @@
-* **[home]()**
-* **[fabrication]()**
-* **[manpage]()**
-* **[partslist]()**
+* **[home](https://github.com/cdyn/kkClave/wiki)**
+* **[fabrication](https://github.com/cdyn/kkClave/wiki/fabrication)**
+* **[manpage](https://github.com/cdyn/kkClave/wiki/manpage)**
+* **[partslist](https://github.com/cdyn/kkClave/wiki/partslist)**
 
 ***
 
