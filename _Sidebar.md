@@ -6,6 +6,6 @@
 
 ***
 
-* *[Fusion 360](../master/fusion)*
-* *[Eagle](../master/eagle)*
-* *[Arduino](../master/arduino_sketch)*
+* *[Fusion 360](../tree/master/fusion)*
+* *[Eagle](../tree/master/eagle)*
+* *[Arduino](../tree/master/arduino_sketch)*
