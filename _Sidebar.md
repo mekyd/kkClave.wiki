@@ -8,4 +8,4 @@
 
 * *[Fusion 360](../master/fusion)*
 * *[Eagle](../master/eagle)*
-* *[Arduino](../master/arduino)*
+* *[Arduino](../master/arduino_sketch)*
