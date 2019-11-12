@@ -1,4 +1,11 @@
 # Fabrication Notes
+1. [Build](#build)
+   1. [Fridge Selection](#selecting-a-frankenfridge)
+   2. [Fridge Preparation](#preparing-the-frankenfridge)
+2. [Wiring](#wiring)
+   1. [Diagram](#diagram)
+   2. [Wire Gauges](#wire-gauges)
+
 ## Build
 ### Selecting a Frankenfridge:
 * Single swing door fridge or smaller, a 600 w heater will have trouble with much more than that
