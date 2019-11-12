@@ -1,1 +1,3 @@
-fabrication
+# Fabrication Notes
+## Build
+## Wiring
