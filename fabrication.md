@@ -2,6 +2,7 @@
 1. [Build](#build)
    1. [Fridge Selection](#selecting-a-frankenfridge)
    2. [Fridge Preparation](#preparing-the-frankenfridge)
+   3. [Clave Assembly](#creating-the-clave)
 2. [Wiring](#wiring)
    1. [Diagram](#diagram)
    2. [Wire Gauges](#wire-gauges)
@@ -17,8 +18,15 @@
 * Disassemble the light ballast and safely cap and terminate any wire ends
 * Drill a whole in the bottom of the back of the light box to create a conduit between the lightbox and the main vessel of the fridge
 * cut holes in the side or top of the lightbox for power supply, ethernet, sd, and usb connectors, mount the connectors
+![Prepped](https://github.com/cdyn/kkClave/blob/master/images/kkClave_fridgeTeardown.jpg)
+* Cut holes for power panel and io panel into the new light lightbox front panel
+### Creating the Clave:
 * pull sensor and load wires from the control box trough the conduit whole
 * place the heater in the bottom of the vessel
+* tuck the led strip, vertically facing rearwards into the shelf rack 
+place one sensor 3/4 and the other 1/4 of the way down the vessel
+* mount the power and io panels
+* tuck the control box into the lightbox and connect all loads, relays, and external connectors
 ## Wiring
 ### Diagram:
 ![Circuit Diagram](https://github.com/cdyn/kkClave/blob/master/images/kkClave_circuit.png)
