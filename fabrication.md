@@ -18,8 +18,8 @@
 * Disassemble the light ballast and safely cap and terminate any wire ends
 * Drill a whole in the bottom of the back of the light box to create a conduit between the lightbox and the main vessel of the fridge
 * cut holes in the side or top of the lightbox for power supply, ethernet, sd, and usb connectors, mount the connectors
-![Prepped](https://github.com/cdyn/kkClave/blob/master/images/kkClave_fridgeTeardown.jpg)
 * Cut holes for power panel and io panel into the new light lightbox front panel
+![Prepped](https://github.com/cdyn/kkClave/blob/master/images/kkClave_fridgeTeardown.jpg)
 ### Creating the Clave:
 * pull sensor and load wires from the control box trough the conduit whole
 * place the heater in the bottom of the vessel
